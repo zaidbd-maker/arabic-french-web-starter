@@ -2,43 +2,116 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Free Arabic and French website starter template">
-    <title>Arabic & French Starter</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free bilingual Arabic and French website starter kit.">
+  <title>Arabic French Starter Kit</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>مرحباً بك | Bienvenue</h1>
-        <p>قالب مجاني لإنشاء مواقع عربية وفرنسية</p>
-        <p>Un modèle gratuit pour vos sites web.</p>
-    </header>
+  <nav class="navbar">
+    <a class="logo" href="#">AF Starter</a>
+    <button id="languageBtn" class="lang-btn" onclick="toggleLanguage()">FR</button>
+  </nav>
 
-    <main>
-        <section class="welcome">
-            <h2>عن المشروع | À propos</h2>
+  <header class="hero">
+    <span class="tag" data-ar="مشروع مفتوح المصدر" data-fr="Projet Open Source">
+      مشروع مفتوح المصدر
+    </span>
 
-            <p>
-                هذا مشروع مفتوح المصدر يساعدك على إنشاء
-                مواقع تدعم اللغة العربية والفرنسية.
-            </p>
+    <h1 data-ar="أنشئ موقعك بلغتك" data-fr="Créez votre site dans votre langue">
+      أنشئ موقعك بلغتك
+    </h1>
 
-            <p>
-                Ce projet vous aide à créer des sites
-                web en arabe et en français.
-            </p>
+    <p data-ar="قوالب HTML و CSS مجانية تدعم العربية والفرنسية."
+       data-fr="Des modèles HTML et CSS gratuits en arabe et en français.">
+      قوالب HTML و CSS مجانية تدعم العربية والفرنسية.
+    </p>
 
-            <a href="https://github.com/zaidbd-maker/arabic-french-web-starter">
-                View on GitHub
-            </a>
-        </section>
-    </main>
+    <a class="primary-btn"
+       href="https://github.com/zaidbd-maker/arabic-french-web-starter"
+       target="_blank"
+       data-ar="استكشف المشروع على GitHub"
+       data-fr="Découvrir le projet sur GitHub">
+       استكشف المشروع على GitHub
+    </a>
+  </header>
 
-    <footer>
-        <p>Made with HTML & CSS | MIT License</p>
-    </footer>
+  <main>
+    <section class="section">
+      <h2 data-ar="لماذا هذا المشروع؟" data-fr="Pourquoi ce projet ?">
+        لماذا هذا المشروع؟
+      </h2>
+
+      <div class="features">
+        <article class="feature">
+          <span>🌍</span>
+          <h3 data-ar="لغتان" data-fr="Deux langues">لغتان</h3>
+          <p data-ar="دعم العربية والفرنسية واتجاهي الكتابة."
+             data-fr="Prise en charge de l'arabe, du français et des deux directions d'écriture.">
+            دعم العربية والفرنسية واتجاهي الكتابة.
+          </p>
+        </article>
+
+        <article class="feature">
+          <span>📱</span>
+          <h3 data-ar="متجاوب" data-fr="Responsive">متجاوب</h3>
+          <p data-ar="يعمل على الهاتف والكمبيوتر."
+             data-fr="Fonctionne sur mobile et ordinateur.">
+            يعمل على الهاتف والكمبيوتر.
+          </p>
+        </article>
+
+        <article class="feature">
+          <span>💻</span>
+          <h3 data-ar="سهل الاستخدام" data-fr="Facile à utiliser">سهل الاستخدام</h3>
+          <p data-ar="مناسب للمبتدئين في HTML و CSS."
+             data-fr="Adapté aux débutants en HTML et CSS.">
+            مناسب للمبتدئين في HTML و CSS.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about">
+      <h2 data-ar="عن المشروع" data-fr="À propos du projet">
+        عن المشروع
+      </h2>
+      <p data-ar="هذا المشروع يوفر نقطة بداية مجانية للمطورين الذين يريدون إنشاء مواقع ثنائية اللغة باستخدام HTML و CSS."
+         data-fr="Ce projet offre un point de départ gratuit aux développeurs qui souhaitent créer des sites bilingues avec HTML et CSS.">
+        هذا المشروع يوفر نقطة بداية مجانية للمطورين الذين يريدون إنشاء مواقع ثنائية اللغة باستخدام HTML و CSS.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with HTML & CSS</p>
+    <p>Open Source · MIT License</p>
+    <a href="https://github.com/zaidbd-maker/arabic-french-web-starter">
+      GitHub Repository
+    </a>
+  </footer>
+
+  <script>
+    let currentLanguage = "ar";
+
+    function toggleLanguage() {
+      currentLanguage = currentLanguage === "ar" ? "fr" : "ar";
+
+      document.documentElement.lang = currentLanguage;
+      document.documentElement.dir =
+        currentLanguage === "ar" ? "rtl" : "ltr";
+
+      document.querySelectorAll("[data-ar]").forEach(element => {
+        element.textContent = element.dataset[currentLanguage];
+      });
+
+      document.getElementById("languageBtn").textContent =
+        currentLanguage === "ar" ? "FR" : "AR";
+    }
+  </script>
 
 </body>
 </html>
+
