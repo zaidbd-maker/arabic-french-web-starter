@@ -27,3 +27,11 @@ Thank you for considering a contribution to Arabic-French Web Starter!
 - [ ] No secrets, tokens, or private information were added.
 
 For larger changes, open an issue first to discuss the proposal.
+
+## Contributing to the template library
+
+The template library lives in `templates.html`, `templates.css`, and `templates.js`. Keep it framework-free and avoid external assets so downloaded templates remain standalone and work on GitHub Pages.
+
+When changing a template, check its Arabic RTL and French LTR content, mobile navigation, preview dialog, copied source, and downloaded HTML. Keep preview content isolated in the sandboxed iframe and do not insert untrusted HTML. Add or update localized interface text in both languages, including accessible names and status messages.
+
+In an issue or pull request, describe the user-facing change, list the template(s) affected, and note the browser and viewport sizes used for testing.
