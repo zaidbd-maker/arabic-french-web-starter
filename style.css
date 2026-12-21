@@ -1,5 +1,4 @@
 
-
 * {
   margin: 0;
   padding: 0;
@@ -14,28 +13,29 @@ body {
 }
 
 .navbar {
-  height: 75px;
-  padding: 0 7%;
+  min-height: 75px;
+  padding: 12px 6%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: white;
-  box-shadow: 0 2px 12px #0000000d;
+  background: #fff;
+  box-shadow: 0 2px 12px #00000012;
 }
 
 .logo {
-  font-size: 22px;
-  font-weight: bold;
   color: #2563eb;
+  font-size: 23px;
+  font-weight: bold;
   text-decoration: none;
 }
 
 .lang-btn {
-  padding: 9px 20px;
-  border: 0;
+  background: #2563eb;
+  color: white;
+  border: none;
   border-radius: 8px;
-  background: #e8efff;
-  color: #1d4ed8;
+  padding: 10px 22px;
+  font-size: 16px;
   font-weight: bold;
   cursor: pointer;
 }
@@ -49,15 +49,15 @@ body {
 
 .tag {
   display: inline-block;
-  padding: 5px 16px;
-  border: 1px solid #ffffff66;
+  border: 1px solid #ffffff77;
   border-radius: 30px;
+  padding: 5px 18px;
   margin-bottom: 20px;
 }
 
 .hero h1 {
   font-size: clamp(32px, 5vw, 52px);
-  margin-bottom: 15px;
+  margin-bottom: 18px;
 }
 
 .hero p {
@@ -69,8 +69,8 @@ body {
   display: inline-block;
   background: white;
   color: #1d4ed8;
-  padding: 12px 25px;
-  border-radius: 9px;
+  padding: 13px 26px;
+  border-radius: 10px;
   font-weight: bold;
   text-decoration: none;
 }
@@ -87,9 +87,9 @@ body {
 }
 
 .section h2 {
+  color: #2563eb;
   font-size: 30px;
   margin-bottom: 30px;
-  color: #1d4ed8;
 }
 
 .features {
@@ -142,3 +142,5 @@ footer a {
     margin: 40px auto;
   }
 }
+
+    
